@@ -7,3 +7,6 @@ In de ontwerpfase ga ik met mijn team verschillende ideeeën voor een squad page
 - Werk je schets netjes uit in Figma, Illustrator of ga meteen los in de browser.
 
 
+
+
+
