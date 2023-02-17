@@ -15,7 +15,7 @@ Eerst heb ik samen met mijn team verschillende ideeën bedacht om bruikbare info
 <img width="250" alt="Screenshot 2023-02-13 at 16 32 31" src="https://user-images.githubusercontent.com/106346778/218501522-a9a30865-5e87-4541-8e98-4629464ce15b.png">
 
 ### Breakdown schets
-- De cloud blijven in columns van 2 onder elkaar staan, alleen de cloud krimpt bij een min-width van 320px.
+- De clouds blijven in columns van 2 onder elkaar staan, alleen de cloud krimpt bij een min-width van 320px.
 Onderstaand wordt met een rode kleur aangegeven welke data uit de API wordt gefetch 
 <img width="350" alt="Screenshot 2023-02-17 at 11 28 14" src="https://user-images.githubusercontent.com/106346778/219619684-84aa109b-b14b-4e19-a001-4ce42dabf9de.png">
 
