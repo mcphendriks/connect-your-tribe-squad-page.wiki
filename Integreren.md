@@ -1,10 +1,4 @@
-Als je online wil testen moet je je project publiceren op internet. Omdat we met Node werken kan dat niet met Github Pages omdat daar alleen statische pagina's kunnen worden gehost. Voor een Node project moet een serveromgeving opgestart worden. Wij gebruiken cyclic.sh als hostingpartij maar je mag natuurlijk je eigen voorkeur volgen als die anders is.
+In de integratiefase heb ik de serveromgeving "cyclic" gebruikt om de pagina te publiceren. 
 
-Aanpak integreerfase
-- Commit en Push jouw project naar GitHub
-- Login bij [cyclic.sh](https://www.cyclic.sh/)
-- Klik op Deploy om een nieuwe App aan te maken
-- Selecteer het tabblad Link Your Own om jouw project te publiceren.
-- Zoek de juiste repository. Cyclic importeert jouw code en voert npm start uit.
-- Er wordt een unieke naam voor jouw project gegenereerd. Op jouw Cyclic pagina zie je alle apps die je hebt aangemaakt
-- Open je squad page in je browser, check of alles werkt en voeg de url van de App toe aan jouw repository op GitHub.
+<img width="500" alt="Screenshot 2023-02-17 at 09 34 56" src="https://user-images.githubusercontent.com/106346778/219594321-d5a9e5b3-e9c9-4285-a3fa-4da61be601c2.png">
+
