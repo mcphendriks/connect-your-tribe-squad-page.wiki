@@ -1,7 +1,8 @@
-In de Testfase controleer je of jouw squad page voldoet aan standaarden. Jouw team kiest daarna het beste, mooiste of meest originele ontwerp en deze presenteren jullie aan de squad.
+# Testfase Squad-page
 
+In de Testfase controleer ik samen met mijn team en individueel of mijn squad page voldoet aan standaarden. 
 
-### Code design-review
+## Code design-review
 
 Tijdens de testfase heb ik issues gemanaged door de labels: design en code toe te voegen in Github.
 
@@ -9,8 +10,36 @@ Tijdens de testfase heb ik issues gemanaged door de labels: design en code toe t
 
 <img width="500" alt="Screenshot 2023-02-17 at 14 37 44" src="https://user-images.githubusercontent.com/106346778/219667158-32c95419-f5cd-4da0-9bf5-9fa8dded6f67.png">
 
+
+***
+
+## Individuele test 
+
 ### Ligthouse test 
 
-
 <img width="250" alt="Screenshot 2023-02-17 at 14 57 04" src="https://user-images.githubusercontent.com/106346778/219675218-4525c8ae-502e-41ae-9207-96aaf688ac72.png">
+
+### Validatie test
+
+### Handmatige test 
+
+
+***
+
+## Wrapping-up pull request 
+
+Tijdens de wrapping-up hebben wij gebruik gemaakt van pull request in Github om conflicten te voorkomen. Elk team-lid heeft in een aparte branche gewerkt, zodat iedereen onafhankelijk zijn koppelde-taak wijzigen kan doorvoeren. 
+We hebben eerst het onderstaand conflict beoordeeld en gecontroleerd en vervolgens samengevoegd in de (main branch).
+
+Dit conflict is ontstaan tijdens het merge met de branch van Jalal. Het conflict is ontstaan omdat iets werd samengevoegd uit de current branch, waardoor er een sluitend haakje miste. Dit conflict is opgelost doordat ik een sluitend haakje heb toegevoegd in de container. 
+<img width="800" alt="Screenshot 2023-02-23 at 19 07 14" src="https://user-images.githubusercontent.com/106346778/220992622-23670fc0-3ef9-460d-a796-61663a190d7b.png">
+
+
+
+
+
+
+
+
+
 
