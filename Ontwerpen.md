@@ -20,6 +20,7 @@ Onderstaand wordt met een rode kleur aangegeven welke data uit de API wordt gefe
 
 ### Prototype Figma
 [Link Figma Design](https://www.figma.com/file/VV0oBnQcr8fi3Yvt64iELK/Connect-your-tribe-squad-page-(S7)?node-id=0%3A1&t=cuPuPH2LjIWqwfKT-0)
+
 1
 <img width="250" alt="Screenshot 2023-02-17 at 11 28 33" src="https://user-images.githubusercontent.com/106346778/219621182-40d3eebd-98d8-42d6-a311-4ebe3723f21e.png">
 2
