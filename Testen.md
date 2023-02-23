@@ -35,6 +35,8 @@ Dit conflict is ontstaan tijdens het merge met de branch van Jalal. Het conflict
 <img width="800" alt="Screenshot 2023-02-23 at 19 07 14" src="https://user-images.githubusercontent.com/106346778/220992622-23670fc0-3ef9-460d-a796-61663a190d7b.png">
 
 
+<img width="500" alt="Screenshot 2023-02-23 at 19 34 19" src="https://user-images.githubusercontent.com/106346778/220999113-a4bc157d-946f-4e9e-854a-7be626f56915.png">
+
 
 
 
