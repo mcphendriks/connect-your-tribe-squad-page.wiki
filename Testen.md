@@ -20,6 +20,9 @@ Tijdens de testfase heb ik issues gemanaged door de labels: design en code toe t
 <img width="250" alt="Screenshot 2023-02-17 at 14 57 04" src="https://user-images.githubusercontent.com/106346778/219675218-4525c8ae-502e-41ae-9207-96aaf688ac72.png">
 
 ### Validatie test
+<img width="871" alt="Screenshot 2023-02-23 at 21 05 09" src="https://user-images.githubusercontent.com/106346778/221018065-3ddfc4ca-ad74-4174-b27b-a922ae24e15a.png">
+
+refactoring issues
 
 ### Handmatige test 
 
