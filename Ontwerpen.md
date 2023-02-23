@@ -42,12 +42,13 @@ Onderstaand wordt met een rode kleur aangegeven welke data uit de API wordt gefe
 ***
 
 ### Wrapping-up 
-- #### Original design (Maika)
+-  **Original design (Maika)**
 De gekozen webpagina door ons team (Jalal, Maika en Zenit)
 
 <img width="400" alt="Screenshot 2023-02-23 at 16 55 33" src="https://user-images.githubusercontent.com/106346778/220960895-62cc7aa1-d510-4e0f-8ab6-560354cc1b1b.png">
 
-- #### Wrapping-up design(samenvoegen van verschillen filter data opties)
+- **Wrapping-up design(samenvoegen van verschillen filter data opties)**
+
  _User Story: Als FDND student wil ik op filteren op droomloopbanen(opties: Frontend Developer, HTML/CSS Developer, Full stack Developer, Not defined yet). en nerds vaardigheden(opties: The Wizard, The Enthusiast, The Inventer, The Mash-Up). De geselecteerde optie toont een lijst van studenten in tweets met een bijbehorende #hashtag. Zo kan de student snel relevante informatie vinden over de studenten_
 
 <img width="400" alt="Screenshot 2023-02-22 at 11 47 05" src="https://user-images.githubusercontent.com/106346778/220959995-2afd8705-14e9-4fc5-a4de-c2bb54af9b08.png">
