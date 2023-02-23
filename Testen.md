@@ -22,7 +22,7 @@ Tijdens de testfase heb ik issues gemanaged door de labels: design en code toe t
 ### Validatie test
 <img width="871" alt="Screenshot 2023-02-23 at 21 05 09" src="https://user-images.githubusercontent.com/106346778/221018065-3ddfc4ca-ad74-4174-b27b-a922ae24e15a.png">
 
-refactoring issues
+refactoring issues [Issue #2](https://github.com/mcphendriks/connect-your-tribe-squad-page/issues/2)
 
 ### Handmatige test 
 
