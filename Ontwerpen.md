@@ -5,6 +5,7 @@ In de ontwerpfase ga ik met mijn team verschillende ideeeën voor een squad page
 
 
 (1e) schets 
+Tijdens het brainstormen ben ik meteen aan de slag gegaan met mijn eerste idee en hierdoor heb ik te veel tijd besteed aan het uitwerken van dit idee. Hierdoor had ik niet genoeg tijd om andere ideeën te bedenken en uit te werken, en heb ik mijn eerste idee als enige optie gehouden. In de toekomst wil ik meer tijd besteden aan het verkennen van andere mogelijkheden en ideeën voordat ik beslis welke weg ik wil inslaan. Hierdoor zal ik meer creatieve oplossingen komen.
 
 <img width="150" src="https://user-images.githubusercontent.com/106346778/218500081-76ee9f5e-effe-4524-a958-625cab59b5b2.jpg">
 <img width="250" alt="Screenshot 2023-02-13 at 16 32 45" src="https://user-images.githubusercontent.com/106346778/218501517-9fe170f0-24dd-4b91-ba7c-b24b5c8fdcef.png">
@@ -37,6 +38,20 @@ Onderstaand wordt met een rode kleur aangegeven welke data uit de API wordt gefe
 <img width="250" alt="Screenshot 2023-02-17 at 11 29 10" src="https://user-images.githubusercontent.com/106346778/219621481-da51c518-1e30-4acf-a067-cd684d5a0326.png">
 6
 <img width="250" alt="Screenshot 2023-02-17 at 11 29 23" src="https://user-images.githubusercontent.com/106346778/219621533-cc03efe0-7621-4aa5-a327-ac6aa7633c51.png">
+
+***
+
+### Wrapping-up 
+- #### Original design (Maika)
+De gekozen webpagina door ons team (Jalal, Maika en Zenit)
+
+<img width="400" alt="Screenshot 2023-02-23 at 16 55 33" src="https://user-images.githubusercontent.com/106346778/220960895-62cc7aa1-d510-4e0f-8ab6-560354cc1b1b.png">
+
+- #### Wrapping-up design(samenvoegen van verschillen filter data opties)
+ _User Story: Als FDND student wil ik op filteren op droomloopbanen(opties: Frontend Developer, HTML/CSS Developer, Full stack Developer, Not defined yet). en nerds vaardigheden(opties: The Wizard, The Enthusiast, The Inventer, The Mash-Up). De geselecteerde optie toont een lijst van studenten in tweets met een bijbehorende #hashtag. Zo kan de student snel relevante informatie vinden over de studenten_
+
+<img width="400" alt="Screenshot 2023-02-22 at 11 47 05" src="https://user-images.githubusercontent.com/106346778/220959995-2afd8705-14e9-4fc5-a4de-c2bb54af9b08.png">
+
 
 
 
