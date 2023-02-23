@@ -36,7 +36,7 @@ Het doel van het maken van de squad-page is om leren bouwen en ontwerpen en zove
 
 De meeste potentie zit in de gebouwde/ontwerpen overzichtspagina "Twitter" van Maika. Dit omdat de gecategoriseerde filteropties van medeklasgenoten makkelijk te implementeren zijn en passen bij de eenvoud van het design. De andere squad-pagina's zijn ontworpen op basis van de individuele gekozen filteropties, waardoor het moeilijker is om in de uiteenlopende ideeën samen te voegen. 
 
-Om de balans tussen haalbaar en creativiteit inzichtelijk te krijgen binnen ons team. Heeft ieder team-lid issues ingeschoten en onderverdeel in labels om prioriteiten te bepalen(MoScoW).
+Om de balans tussen haalbaar en creativiteit inzichtelijk te krijgen binnen ons team, heeft ieder team-lid issues ingeschoten en onderverdeel in labels om prioriteiten te bepalen(MoScoW).
 - [labeling prioriteiten](https://github.com/maikangn/connect-your-tribe-squad-page/issues)
 
 <img width="500" alt="Screenshot 2023-02-22 at 12 47 09" src="https://user-images.githubusercontent.com/106346778/220984371-c6fcb88c-dbe5-4fbd-9311-aac3cda0e608.png">
