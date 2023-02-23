@@ -5,7 +5,7 @@ Als FDND-student wil ik een filteroptie genaamd "Ambities" hebben, zodat ik kan 
 
 ### Onderzoek van wat ik allemaal kan doen met de [WHOIS API](https://whois.fdnd.nl/).
 
-Eerst heb ik samen met mijn team verschillende ideeën bedacht om bruikbare informatie te sorteren uit de WHOIS API. Hiervoor hebben we gebruik gemaakt van het organisatiesysteem en hebben we deze onderverdeeld in exacte zoekresultaten en vage(Abigue). Ik heb hiervoor een user story bedacht om meer duidelijk te krijgen wat ik nodig heb. 
+Eerst heb ik samen met mijn team verschillende ideeën bedacht om bruikbare informatie te sorteren uit de WHOIS API. Hiervoor hebben we gebruik gemaakt van het organisatiesysteem. Deze data opties zijn onderverdeeld in exacte zoekresultaten en vage(Abigue). Ik heb hiervoor een user story bedacht om meer duidelijk te krijgen wat ik nodig heb om te kunnen filteren. 
 
 <img width="250" src="https://user-images.githubusercontent.com/106346778/218495984-aedf91bb-67fd-4d28-9bdc-a2efdfd6ff50.jpg">
 
