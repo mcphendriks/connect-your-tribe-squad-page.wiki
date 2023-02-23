@@ -12,8 +12,8 @@ Tijdens het brainstormen ben ik meteen aan de slag gegaan met mijn eerste idee e
 <img width="250" alt="Screenshot 2023-02-13 at 16 32 31" src="https://user-images.githubusercontent.com/106346778/218501522-a9a30865-5e87-4541-8e98-4629464ce15b.png">
 
 ### Breakdown schets
-- De clouds blijven in columns van 2 onder elkaar staan, alleen de cloud krimpt bij een min-width van 320px.
-Onderstaand wordt met een rode kleur aangegeven welke data uit de API wordt gefetch 
+_De omcirkeld data content wordt uit de API fetch._
+
 <img width="350" alt="Screenshot 2023-02-17 at 11 28 14" src="https://user-images.githubusercontent.com/106346778/219619684-84aa109b-b14b-4e19-a001-4ce42dabf9de.png">
 
 <img width="300" alt="Screenshot 2023-02-17 at 11 35 15" src="https://user-images.githubusercontent.com/106346778/219620944-acfd3a76-65ca-44e5-953a-f429ec13ef5e.png">
