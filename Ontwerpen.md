@@ -1,8 +1,8 @@
+# Ontwerpfase Squad-page
+
 In de ontwerpfase ga ik met mijn team verschillende ideeeën voor een squad page bedenken en schetsen.
 
-### Ideegeneratie: 
-
-
+## Ideegeneratie: 
 
 (1e) schets 
 Tijdens het brainstormen ben ik meteen aan de slag gegaan met mijn eerste idee en hierdoor heb ik te veel tijd besteed aan het uitwerken van dit idee. Hierdoor had ik niet genoeg tijd om andere ideeën te bedenken en uit te werken, en heb ik mijn eerste idee als enige optie gehouden. In de toekomst wil ik meer tijd besteden aan het verkennen van andere mogelijkheden en ideeën voordat ik beslis welke weg ik wil inslaan. Hierdoor zal ik meer creatieve oplossingen komen.
@@ -11,14 +11,14 @@ Tijdens het brainstormen ben ik meteen aan de slag gegaan met mijn eerste idee e
 <img width="250" alt="Screenshot 2023-02-13 at 16 32 45" src="https://user-images.githubusercontent.com/106346778/218501517-9fe170f0-24dd-4b91-ba7c-b24b5c8fdcef.png">
 <img width="250" alt="Screenshot 2023-02-13 at 16 32 31" src="https://user-images.githubusercontent.com/106346778/218501522-a9a30865-5e87-4541-8e98-4629464ce15b.png">
 
-### Breakdown schets
+## Breakdown schets
 _De omcirkeld data content wordt uit de API fetch._
 
 <img width="350" alt="Screenshot 2023-02-17 at 11 28 14" src="https://user-images.githubusercontent.com/106346778/219619684-84aa109b-b14b-4e19-a001-4ce42dabf9de.png">
 
 <img width="300" alt="Screenshot 2023-02-17 at 11 35 15" src="https://user-images.githubusercontent.com/106346778/219620944-acfd3a76-65ca-44e5-953a-f429ec13ef5e.png">
 
-### Prototype Figma
+## Prototype Figma
 [Link Figma Design](https://www.figma.com/file/VV0oBnQcr8fi3Yvt64iELK/Connect-your-tribe-squad-page-(S7)?node-id=0%3A1&t=cuPuPH2LjIWqwfKT-0)
 
 1
@@ -34,13 +34,13 @@ _De omcirkeld data content wordt uit de API fetch._
 6
 <img width="250" alt="Screenshot 2023-02-17 at 11 29 23" src="https://user-images.githubusercontent.com/106346778/219621533-cc03efe0-7621-4aa5-a327-ac6aa7633c51.png">
 
-#### Colour/Typografie
+### Colour/Typografie
 
 <img width="500" alt="Screenshot 2023-02-17 at 11 40 44" src="https://user-images.githubusercontent.com/106346778/219622380-26604200-bd5e-4c41-887f-a6757051e8cb.png">
 
 ***
 
-### Wrapping-up 
+## Wrapping-up 
 -  **Original design (Maika)**
 De gekozen webpagina door ons team (Jalal, Maika en Zenit)
 
