@@ -31,7 +31,7 @@ _Als FDND-student wil ik een filteroptie genaamd "Ambities" hebben, zodat ik kan
 ### Doel 
 Het doel van het maken van de squad-page is om leren bouwen en ontwerpen en zoveel mogelijk FDND studenten de mogelijkheid te geven om te filteren op gecategoriseerde data vanuit de API.
 
-**Gekozen Squatpage:** 
+### Gekozen Squatpage
 
 De meeste potentie zit in een overzicht twitter pagina van (Maika) omdat de filteropties van medeklasgenoten makkelijk de gecategoriseerde filter opties makkelijk te implementeren zijn. De andere squad pagina zijn ontworpen op basis van de individuele gekozen filteropties en is ver weg van het de indivuele bedacht concepten samenvoegen. 
 
