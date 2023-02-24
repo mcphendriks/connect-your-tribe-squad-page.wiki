@@ -1,13 +1,10 @@
-In de bouwfase werk ik mijn ontwerp uit met Node en JSON.
+# Bouwfase Squad-page
 
+In de bouwfase werk ik mijn ontwerp uit met Node en JSON en haal ik gegeven op uit de REST API (WHOIS)
 
-- Fork deze leertaak en clone deze op jouw computer.
-- Open deze leertaak in jouw editor (bijv. Visual Studio Code).
-- Open de terminalen voer het commando npm install. Je gebruikt NPM om een express inclusief alle afhankelijkheden te installeren.
-- Kopieer de files van je visitekaartje opdracht naar deze leertaak om met Node en JSON aan de slag te kunnen. (index.js, /views en /public
-...
+## EJS code
 
-Deze code is geschreven in EJS met behulp van een Javascript loop.
+Deze code is geschreven in EJS met behulp van een Javascript loop en haalt gegevens op uit de (REST API)
 -EJS is een JavaScript-templating 
 -Zorgt voor het om HTML-templates eenvoudige te make te hergebruiken met behulp van JavaScript.
 -Wordt gebruikt voor het maken van dynamische HTML-pagina's 
@@ -35,3 +32,5 @@ kortop, EJS is een JavaScript-template die wordt gebruikt voor het maken van dyn
             </div>
       </section>
 ```
+
+## 
