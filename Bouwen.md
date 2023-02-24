@@ -11,7 +11,7 @@ Deze code is geschreven in EJS met behulp van een Javascript loop en haalt gegev
 - Haalt gegevens op die zijn opgeslagen in een server-side database (Node.js) Tip: Je kan ook client-side werken met EJS. 
 - Je kunt variabelen, loops, conditionals en andere JavaScript-functies gebruiken
 
-kortop, EJS is een JavaScript-template die wordt gebruikt voor het maken van dynamische HTML-pagina's op de server-side. EJS zorgt ervoor dat je html eenvoudig kan hergebruiken door sjablonen, zoals header en footer. Het wordt vaak gebouwd in combinatie met Node.js
+kortop, EJS is een JavaScript-template die wordt gebruikt voor het maken van dynamische HTML-pagina's op de server-side. EJS zorgt ervoor dat je HTML eenvoudig kan hergebruiken door sjablonen, zoals header en footer. Het wordt vaak gebouwd in combinatie met Node.js
 
 ```
  <section>
@@ -54,7 +54,7 @@ data.squad.members.forEach(function(member) {
 ```
 
 ```
-///Maak de route in de indes en filter dummy (data)
+///Maak de route in de index voor het filteren van de dummy data links 
 app.get('/', function (req, res) {
   ///filteren dummy (data)
   const filtered = structuredClone(data)
