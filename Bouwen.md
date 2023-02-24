@@ -40,7 +40,7 @@ kortop, EJS is een JavaScript-template die wordt gebruikt voor het maken van dyn
 
 kortom, Het doel van de code is om een API op te halen van een externe URL, dummy data toe te voegen als er geen ambitie is opgegeven in de API-gegevens en deze vervolgens te filteren op basis van een queryparameter(Frontend engineer', 'HTML/CSS developer', 'Frontend webdesigner', 'Not yet defined) en deze te tonen in een sjabloon: index.ejs.
 
-## index.js code
+### index.js code
 ``` 
 // De URL wordt gebruikt om informatie op te halen van de API
 const url ='https://whois.fdnd.nl/api/v1/squad/squat-c-2022' 
@@ -71,3 +71,9 @@ app.get('/', function (req, res) {
   res.render('index', filtered)
 })
 ```
+
+
+***
+
+## Conflicten
+_Tijdens het bouwen van de code ben ik  onderstaande conflicten tegen gekomen._
