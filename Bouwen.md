@@ -5,11 +5,11 @@ In de bouwfase werk ik mijn ontwerp uit met Node en JSON en haal ik gegeven op u
 ## EJS code
 
 Deze code is geschreven in EJS met behulp van een Javascript loop en haalt gegevens op uit de (REST API)
--EJS is een JavaScript-templating 
--Zorgt voor het om HTML-templates eenvoudige te make te hergebruiken met behulp van JavaScript.
--Wordt gebruikt voor het maken van dynamische HTML-pagina's 
--Haalt gegevens op die zijn opgeslagen in een server-side database (Node.js) Tip: Je kan ook client-side werken met EJS. 
--Je kunt variabelen, loops, conditionals en andere JavaScript-functies gebruiken
+- EJS is een JavaScript-templating 
+- Zorgt voor het om HTML-templates eenvoudige te make te hergebruiken met behulp van JavaScript.
+- Wordt gebruikt voor het maken van dynamische HTML-pagina's 
+- Haalt gegevens op die zijn opgeslagen in een server-side database (Node.js) Tip: Je kan ook client-side werken met EJS. 
+- Je kunt variabelen, loops, conditionals en andere JavaScript-functies gebruiken
 
 kortop, EJS is een JavaScript-template die wordt gebruikt voor het maken van dynamische HTML-pagina's op de server-side. EJS zorgt ervoor dat je html eenvoudig kan hergebruiken door sjablonen, zoals header en footer. Het wordt vaak gebouwd in combinatie met Node.js
 
