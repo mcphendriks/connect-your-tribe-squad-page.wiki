@@ -34,3 +34,34 @@ kortop, EJS is een JavaScript-template die wordt gebruikt voor het maken van dyn
 ```
 
 ## 
+
+``` 
+// De URL wordt gebruikt om informatie op te halen van de API
+const url ='https://whois.fdnd.nl/api/v1/squad/squat-c-2022' 
+// Fetch gegevens op van de opgegeven URL, parsed deze als JSON en wijst het resultaat toe aan de variabele "data".
+const data = await fetch(url).then((response) => response.json())
+```
+
+```
+// Tijdelijke Dummy data
+const ambitions = ['Frontend engineer', 'HTML/CSS developer', 'Frontend webdesigner', 'Not yet defined'];
+data.squad.members.forEach(function(member) {
+  if (!member.ambition) {
+    // Pak een random ambition en zet deze in de member
+    member.ambition = ambitions[Math.floor(Math.random() * ambitions.length)]
+  }
+})
+```
+
+```
+///Maak de route in de indes en filter dummy (data)
+app.get('/', function (req, res) {
+  ///filteren dummy (data)
+  const filtered = structuredClone(data)
+
+  if (req.query.ambition) {
+    filtered.squad.members = filtered.squad.members.filter((member) => member.ambition == req.query.ambition)
+  }
+  res.render('index', filtered)
+})
+```
