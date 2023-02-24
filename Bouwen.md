@@ -33,7 +33,12 @@ kortop, EJS is een JavaScript-template die wordt gebruikt voor het maken van dyn
       </section>
 ```
 
-## 
+## Javascript met behulp van een Node.js-omgeving en de Express.js-bieb.
+- Het eerste deel haalt gegevens uit API met behulp van fetch() en parsed deze als JSON.
+- Het tweede deel voegt tijdelijke dummy data toe aan data als er geen ambitie is opgegeven in de API. Dit wordt gedaan door een willekeurige ambitie te selecteren uit een array(ambities uit in de parameter) deze toe te voegen aan elk lid van de "squad" in data.
+- Het derde deel stelt een route in voor de indexpagina van de website, waarbij data wordt gefilterd op basis van de ambitie die is opgegeven in de queryparameter. 
+
+kortom, Het doel van de code is om een API op te halen van een externe URL, dummy data toe te voegen als er geen ambitie is opgegeven in de API-gegevens en deze vervolgens te filteren op basis van een queryparameter(Frontend engineer', 'HTML/CSS developer', 'Frontend webdesigner', 'Not yet defined) en deze te tonen in een sjabloon: index.ejs.
 
 ``` 
 // De URL wordt gebruikt om informatie op te halen van de API
