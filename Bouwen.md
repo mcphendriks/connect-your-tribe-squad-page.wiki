@@ -2,7 +2,7 @@
 
 In de bouwfase werk ik mijn ontwerp uit met Node en JSON en haal ik gegeven op uit de [WHOIS API](https://whois.fdnd.nl/).
 
-## EJS code
+## index.ejs code
 
 Deze code is geschreven in EJS met behulp van een Javascript loop en haalt gegevens op uit de (REST API)
 - EJS is een JavaScript-templating 
@@ -40,6 +40,7 @@ kortop, EJS is een JavaScript-template die wordt gebruikt voor het maken van dyn
 
 kortom, Het doel van de code is om een API op te halen van een externe URL, dummy data toe te voegen als er geen ambitie is opgegeven in de API-gegevens en deze vervolgens te filteren op basis van een queryparameter(Frontend engineer', 'HTML/CSS developer', 'Frontend webdesigner', 'Not yet defined) en deze te tonen in een sjabloon: index.ejs.
 
+## index.js code
 ``` 
 // De URL wordt gebruikt om informatie op te halen van de API
 const url ='https://whois.fdnd.nl/api/v1/squad/squat-c-2022' 
