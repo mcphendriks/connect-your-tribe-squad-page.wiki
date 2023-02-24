@@ -1,6 +1,6 @@
 # Bouwfase Squad-page
 
-In de bouwfase werk ik mijn ontwerp uit met Node en JSON en haal ik gegeven op uit de REST API (WHOIS)
+In de bouwfase werk ik mijn ontwerp uit met Node en JSON en haal ik gegeven op uit de [WHOIS API](https://whois.fdnd.nl/).
 
 ## EJS code
 
