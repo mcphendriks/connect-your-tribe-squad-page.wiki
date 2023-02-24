@@ -32,7 +32,7 @@ kortop, EJS is een JavaScript-template die wordt gebruikt voor het maken van dyn
             </div>
       </section>
 ```
-### index.js code
+## index.js code
 
 Javascript met behulp van een Node.js-omgeving en de Express.js-bieb.
 - Het eerste deel haalt gegevens uit API met behulp van fetch() en parsed deze als JSON.
