@@ -24,7 +24,12 @@ Tijdens de testfase heb ik issues gemanaged door de labels: design en code toe t
 
 refactoring issues [Issue #2](https://github.com/mcphendriks/connect-your-tribe-squad-page/issues/2)
 
-### Handmatige test 
+### Colour contrast test 
+De CCA test laat een te lage ratio zien van 1.4, de contrast Ratio heeft ten minste een 4.5:1 level nodig.
+De text kleur verwisseld met de background-kleur en geeft een goede ratio aan van 7.8.1
+[Bron: Contrast Ratio](https://www.w3.org/WAI/WCAG21/Understanding/contrast-minimum.html) 
+
+<img width="450" alt="Screenshot 2023-02-25 at 09 22 21" src="https://user-images.githubusercontent.com/106346778/221346991-a672c860-4791-4089-9fe5-50d423ba8d89.png">
 
 
 ***
