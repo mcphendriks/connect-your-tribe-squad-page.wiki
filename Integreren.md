@@ -4,11 +4,11 @@
 <img width="500" alt="Screenshot 2023-02-17 at 09 34 56" src="https://user-images.githubusercontent.com/106346778/219594321-d5a9e5b3-e9c9-4285-a3fa-4da61be601c2.png">
 
 # Installatie Node.js
-installeer de Node ontwikkelomgeving, kies 18.14.0 LTS
+1. installeer de Node ontwikkelomgeving, kies 18.14.0 LTS
 
-Voer in de terminal het commando npm install uit (Je gebruikt NPM, om een express inclusief alle afhankelijkheden te installeren.
+2. Voer in de terminal het commando npm install uit (Je gebruikt NPM, om een express inclusief alle afhankelijkheden te installeren.
 
-Voer in de terminal het commando npm start uit. er verschijnt over het opstarten van de server: Application started on http://localhost:8000/.
+3. Voer in de terminal het commando npm start uit. er verschijnt over het opstarten van de server: Application started on http://localhost:8000/.
 
 # Mappen inrichten in Node.js
 
