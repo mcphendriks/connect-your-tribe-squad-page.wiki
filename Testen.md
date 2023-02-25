@@ -33,6 +33,8 @@ De button een box shadow gegeven en de achtergrondafbeelding gewijzigd, dit  gee
 
 <img width="250" alt="Screenshot 2023-02-25 at 09 24 15" src="https://user-images.githubusercontent.com/106346778/221347085-07089806-f0e4-482b-b1ad-ff5673240f37.png">
 
+<img width="250" alt="Screenshot 2023-02-25 at 09 26 49" src="https://user-images.githubusercontent.com/106346778/221347215-b62a4b8f-bb4c-46f7-9dee-2960ef16dd02.png">
+
 
 
 ***
