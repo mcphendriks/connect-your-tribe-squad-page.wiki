@@ -26,10 +26,13 @@ refactoring issues [Issue #2](https://github.com/mcphendriks/connect-your-tribe-
 
 ### Colour contrast test 
 De CCA test laat een te lage ratio zien van 1.4, de contrast Ratio heeft ten minste een 4.5:1 level nodig.
-De text kleur verwisseld met de background-kleur en geeft een goede ratio aan van 7.8.1
+De button een box shadow gegeven en de achtergrondafbeelding gewijzigd, dit  geeft een goede ratio aan van 6.1
 [Bron: Contrast Ratio](https://www.w3.org/WAI/WCAG21/Understanding/contrast-minimum.html) 
 
-<img width="450" alt="Screenshot 2023-02-25 at 09 22 21" src="https://user-images.githubusercontent.com/106346778/221346991-a672c860-4791-4089-9fe5-50d423ba8d89.png">
+<img width="250" alt="Screenshot 2023-02-25 at 09 22 21" src="https://user-images.githubusercontent.com/106346778/221346991-a672c860-4791-4089-9fe5-50d423ba8d89.png">
+
+<img width="250" alt="Screenshot 2023-02-25 at 09 24 15" src="https://user-images.githubusercontent.com/106346778/221347085-07089806-f0e4-482b-b1ad-ff5673240f37.png">
+
 
 
 ***
