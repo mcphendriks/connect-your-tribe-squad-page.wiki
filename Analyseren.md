@@ -33,7 +33,7 @@ Gezamenlijk met ons team hebben we afgesproken om elkaar te begeleiden waar nodi
 
 ***
 
-## Wrapping-up team
+## Wrapping-up Team (Jalal, Maika, Zenit en ik)
 
 ### Doel 
 Het doel van het maken van de squad-page is om leren bouwen en ontwerpen en zoveel mogelijk FDND studenten de mogelijkheid te geven om te filteren op gecategoriseerde data vanuit de API.
