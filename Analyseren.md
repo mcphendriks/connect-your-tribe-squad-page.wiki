@@ -22,8 +22,8 @@ _Als FDND-student wil ik een filteroptie genaamd "Ambities" hebben, zodat ik kan
 
 ***
 
-_Communicatie-plaats: 
-### Teams_
+_Communicatie-plaats:_
+### Teams
 Gezamenlijk met ons team hebben we afgesproken om elkaar te begeleiden waar nodig via Teams, mocht niet iedereen aanwezig kunnen zijn op school.
 
 <img width="500" alt="Screenshot 2023-02-25 at 09 50 55" src="https://user-images.githubusercontent.com/106346778/221348153-ed179e26-60e1-434b-aeb9-6a4df84d211a.png">
